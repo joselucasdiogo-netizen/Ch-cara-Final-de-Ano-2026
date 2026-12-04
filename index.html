@@ -537,7 +537,7 @@ function renderRepasse(){
     <div class="stamp ${pago ? 'paid' : ''}">
       <div class="circle">${pago ? '✓' : CONFIG.meses[i]}</div>
       <small>${CONFIG.meses[i]}</small>
-      ${comprovantesChacara[i] ? `<a class="comprovante-link" href="${comprovantesChacara[i]}" target="_blank" rel="noopener" style="font-size: 18px;"><strong>📎 comprovante</strong></a>` : ''}
+      ${comprovantesChacara[i] ? `<a class="comprovante-link" href="${comprovantesChacara[i]}" target="_blank" rel="noopener" style="font-size: 10px;"><strong>📎 comprovante</strong></a>` : ''}
     </div>
   `).join('');
 
